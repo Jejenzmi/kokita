@@ -1,0 +1,28 @@
+# Dependencies
+node_modules/
+**/node_modules/
+
+# Build output
+dist/
+**/dist/
+backend/dist/
+frontend/dist/
+
+# Environment / SECRETS — JANGAN pernah di-commit
+.env
+*.env
+!*.env.example
+deploy/flip.env
+
+# Logs & temp
+*.log
+npm-debug.log*
+.DS_Store
+*.tsbuildinfo
+
+# Editor
+.vscode/
+.idea/
+
+# Prisma local artifacts
+backend/prisma/*.db
